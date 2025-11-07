@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content=".............">
+    <title>ثبت‌نام / ورود</title>
+    <!-- _________________________توضیحات باشه اخرش -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" 
+        crossorigin="anonymous" 
+        referrerpolicy="no-referrer" />
+    <link rel="website icon" type="png" href="../img/logo3.png">
+    <link rel="stylesheet" href="../src/output.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        @font-face {
+            font-family: vazir;
+            src: url("../font-vazir/Vazir-Medium-FD.woff") format("woff");
+            src: url("../font-vazir/Vazir-Medium-FD.woff2") format("woff2");
+        }
+
+        *{
+            margin: 0;
+            padding:0;
+            box-sizing: border-box;
+
+            font-family:vazir;
+        }
+
+        @media (max-width: 1280px) {
+            *{
+                font-size:14px;
+            }
+        }
+        @media (max-width: 1130px) {
+            *{
+                font-size:13px;
+            }
+        }
+        @media (max-width: 1045px) {
+            *{
+                font-size:12px;
+            }
+        }
+        @media (max-width: 890px) {
+            *{
+                font-size:11px;
+            }
+        }
+        @media (max-width: 670px) {
+            *{
+                font-size:10px;
+            }
+        }
+        
+
+        #main .main-container .inset{
+            box-shadow:
+            inset 0 1px 3px rgba(255,255,255,0.7),
+            inset 0 -2px 3px rgba(0,0,0,0.15),
+            0 6px 12px rgba(0,0,0,0.2)
+        }
+        .insetgreen{box-shadow: 
+            inset 0 2px 4px rgba(255,255,255,0.3),
+            inset 0 -3px 6px rgba(0,0,0,0.3),
+            0 8px 15px rgba(0,0,0,0.25);
+        }
+        input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        input[type=number]{
+            -moz-appearance: textfield;
+        }
+
+    </style>
+</head>
+<body class="bg-gradient-to-r from-black/20 via-white to-black/20">
+    <!-- _palet____white   --green--#2ecc71      --orange--#e67e22____ -->
+    <!-- ____________________header___________ -->
+    <header id="header" class=" text-black/80">
+        <div class="insetgreen header-container lg:w-[77rem] md:w-[67rem]  sm:w-[57rem] mt-2 rounded-full flex justify-between content-center h-auto p-2 mx-auto bg-[#2ecc71]">
+            <!-- logo -->
+            <div class="">
+                <h1 class="flex h-auto items-center w-auto">
+                    <a href="#"><img class="h-[3rem]" src="../img/logo3.png" alt="زمین باز"></a>
+                    <p class="w-auto text-2xl mr-2 text-black">زمین باز</p>
+                </h1>
+            </div>
+
+            <!-- menu -->
+            <div class=""></div>
+
+            <!-- sign-in -->
+            <div class="">
+                <div class="flex items-center h-full">
+                    <button onclick="window.location.href='./Registeration.html'" style="transition: 0.4s;" class="block border-b-4 border-white hover:border-[#e67e22] ml-2 py-2 px-3 hover:bg-white rounded-full active:scale-95 transition duration-300">ثبت مکان شما <span class="fas fa-futbol"></span></button>
+                    <!-- <button style="transition: 0.4s;" class="block border-b-4 border-white hover:border-[#e67e22] py-2 px-4  hover:bg-[#fff] rounded-full active:scale-95 transition duration-300">ثبت نام / ورود <span class="fas fa-sign-out-alt"></span></button> -->
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ______________________main_____________ -->
+    <main id="main" class=" text-black/80 h-auto">
+        <div class="main-container lg:w-[77rem] md:w-[67rem] sm:w-[57rem] h-auto mx-auto p-2 mt-5 ">
+            
+            <!-- section-1 -->
+            <section class="section1 h-auto rounded-xl inset">
+                <div class="p-5 text-center flex justify-center relative">
+                    <h2 class="text-center text-2xl">ثبت‌نام یا ورود ؟</h2>
+                    <a style="transition:0.3s;" href="../index.html" class="absolute bottom-1 left-5 flex justify-self-end items-center flex-col-reverse px-8 active:scale-95 transition duration-300">خانه<span class="fas fa-home text-3xl"></span></a>
+                </div>
+            </section>
+            <!-- -------section-2------ -->
+             <section class="insetgreen section2 rounded-xl bg-[#2ecc71] mt-8">
+                <div class="p-5 py-5">
+                    <div class="flex justify-center gap-5 mb-7 inset py-5 rounded-xl w-[20rem] mx-auto">
+                        <button class="outline-double outline-2 outline-white/30 inset border-r-8 border-[#e67e22] w-24 py-2 rounded-r-xl hover:bg-white/80 active:scale-95 transition duration-300" id="signupTab">ثبت‌نام</button>
+                        <button class="bg-white outline-white outline-double outline-2  inset border-l-8 border-[#e67e22] w-24 py-2 rounded-e-xl hover:bg-white/80 active:scale-95 transition duration-300" id="loginTab">ورود</button>
+                    </div>
+                    <form class="inset p-5 rounded-xl" action="#" method="post" id="loginForm">
+                        <h3 class="mb-5 text-center w-[5rem] py-3 mx-auto inset rounded-xl text-xl">ورود</h3>
+                        <div class="px-32 flex gap-5 flex-col justify-center items-center mb-5">
+                            <input class="bg-white rounded h-[3rem] w-[20rem] indent-3 focus:ring-4 focus:ring-[#e67e22] outline-double outline-[#e67e22] text-center" type="number" placeholder="شماره تلفن" required>
+                            <input class="bg-white rounded h-[3rem] w-[20rem] indent-3 focus:ring-4 focus:ring-[#e67e22] outline-double outline-[#e67e22] text-center" type="password" placeholder="رمز عبور" required>
+                        </div>
+                        <div class="text-center">
+                            <button class="bg-[#e67e22] border-2 border-white py-2 px-24 inset hover:bg-[#cb6f1e] active:scale-95 transition duration-300 rounded text-white" type="submit">برو بینم</button>
+                        </div>
+                    </form>
+                    <form class="inset p-5 rounded-xl hidden" action="#" method="post" id="signupForm">
+                        <h3 class="mb-5 text-center w-[7rem] py-3 mx-auto inset rounded-xl text-xl">ثبت‌ نام</h3>
+                        <div class="px-32 flex gap-5 flex-col justify-center items-center mb-5">
+                            <input class="bg-white rounded h-[3rem] w-[20rem] indent-3 focus:ring-4 focus:ring-[#e67e22] outline-double outline-[#e67e22] text-center" type="text" placeholder="نام" required>
+                            <input class="bg-white rounded h-[3rem] w-[20rem] indent-3 focus:ring-4 focus:ring-[#e67e22] outline-double outline-[#e67e22] text-center" type="text" placeholder="نام خانوادگی" required>
+                            <input class="bg-white rounded h-[3rem] w-[20rem] indent-3 focus:ring-4 focus:ring-[#e67e22] outline-double outline-[#e67e22] text-center" type="number" placeholder="شماره تلفن" required>
+                            <input class="bg-white rounded h-[3rem] w-[20rem] indent-3 focus:ring-4 focus:ring-[#e67e22] outline-double outline-[#e67e22] text-center" type="password" placeholder="رمز عبور" required>
+                            <input class="bg-white rounded h-[3rem] w-[20rem] indent-3 focus:ring-4 focus:ring-[#e67e22] outline-double outline-[#e67e22] text-center" type="password" placeholder="تکرار رمز عبور" required>
+                            <input class="bg-white rounded h-[3rem] w-[20rem] indent-3 focus:ring-4 focus:ring-[#e67e22] outline-double outline-[#e67e22] text-center" type="text" placeholder="ایمیل (اختیاری)">
+                        </div>
+                        <div class="text-center">
+                            <button class="bg-[#e67e22] border-2 border-white py-2 px-24 inset hover:bg-[#cb6f1e] active:scale-95 transition duration-300 rounded text-white" type="submit">ثبت کن بینم</button>
+                        </div>
+                    </form>
+                </div>
+             </section>
+
+            <!-- section-3 -->
+            <section class="section3 my-8 p-5 inset rounded-xl">
+                <div class="text-center">
+                    <div class="flex justify-center gap-3 text-lg">
+                        <p>پشتیبانی و ساعت پاسخگویی :</p>
+                        <p> 11صبح الی 12شب</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- ______________________footer_____________ -->
+    <footer id="footer" class="text-black/80 ">
+        <div class="insetgreen footer-container lg:w-[77rem] md:w-[67rem] sm:w-[57rem] h-auto mx-auto p-2 mb-2 rounded-xl bg-[#2ecc71]">
+            <div class="flex justify-around flex-col sm:flex sm:flex-row">
+                <div class="py-10 text-center sm:text-start">
+                    <h5 class="text-3xl">اطلاعات ما</h5>
+                    <ul class=" mt-5 flex flex-col gap-5">
+                        <li>
+                            <button onclick="window.location.href='./About-us.html'" style="transition:0.4s;" class="hover:bg-white border-r-4 border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">درباره ما</button>
+                        </li>
+                        <li>
+                            <button onclick="window.location.href='./Contact-us.html'" style="transition:0.4s;" class="hover:bg-white border-r-4 border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">ارتباط با ما</button>
+                        </li>
+                        <li>
+                            <button onclick="window.location.href='./Rules.html'" style="transition:0.4s;" class="hover:bg-white border-r-4 border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">شرایط و قوانین</button>
+                        </li>
+                    </ul>
+                </div>
+                <div class="py-5 sm:py-10 text-center sm:text-start">
+                    <h5 class="text-3xl">کاربر</h5>
+                    <ul class=" mt-5 flex flex-col gap-5">
+                        <li>
+                            <button onclick="window.location.href='./Questions.html'" style="transition:0.4s;" class="hover:bg-white border-r-4 border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">سوالات متداول</button>
+                        </li>
+                        <li>
+                            <button onclick="window.location.href='./Criticism.html'" style="transition:0.4s;" class="hover:bg-white border-r-4 border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">انتقادها و پیشنهادها</button>
+                        </li>
+                        <li>
+                            <button onclick="window.location.href='./Privacy.html'" style="transition:0.4s;" class="hover:bg-white border-r-4  border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">حریم خصوصی</button>
+                        </li>
+                    </ul>
+                </div>
+                <div class="py-10 text-center sm:text-start">
+                    <h5 class="text-3xl">شهر های تحت پوشش</h5>
+                    <ul class=" mt-5 flex flex-col gap-5">
+                        <li>
+                            <p class="inline border-r-4 border-l-4 sm:border-l-0 pr-4   px-4 transition duration-300">ساری</p>
+                        </li>
+                        <li>
+                            <p class="inline border-r-4 border-l-4 sm:border-l-0 pr-4   px-4 transition duration-300 opacity-50" >قائمشهر...به‌زودی</p>
+                        </li>
+                        <li>
+                            <p class="inline border-r-4 border-l-4 sm:border-l-0 pr-4   px-4 transition duration-300 opacity-50" >نکا...به‌زودی</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright text-center">تمامی حقوق این سایت برای <a href="#" class="text-black hover:text-white border-b-2 border-black hover:border-white transition duration-300">زمین باز</a> محفوظ است &copy;</div>
+        </div>
+    </footer>
+
+
+    <script>
+        const loginTab=document.getElementById('loginTab');
+        const signupTab=document.getElementById('signupTab');
+        const loginForm=document.getElementById('loginForm');
+        const signupForm=document.getElementById('signupForm');
+
+        loginTab.addEventListener('click',() =>{
+            loginTab.classList.remove('bg-white','outline-white');
+            loginTab.classList.add('bg-white','outline-white');
+            signupTab.classList.add('bg-white','outline-white');
+            signupTab.classList.remove('bg-white','outline-white');
+
+            loginForm.classList.remove('hidden');
+            signupForm.classList.add('hidden');
+        });
+        signupTab.addEventListener('click',()=>{
+            signupTab.classList.remove('bg-white','outline-white');
+            signupTab.classList.add('bg-white','outline-white');
+            loginTab.classList.add('bg-white','outline-white/30');
+            loginTab.classList.remove('bg-white','outline-white');
+
+            signupForm.classList.remove('hidden');
+            loginForm.classList.add('hidden');
+        })
+    </script>
+</body>
+</html>

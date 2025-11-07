@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content=".............">
+    <title>حریم خصوصی</title>
+    <!-- _________________________توضیحات باشه اخرش -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" 
+        crossorigin="anonymous" 
+        referrerpolicy="no-referrer" />
+    <link rel="website icon" type="png" href="../img/logo3.png">
+    <link rel="stylesheet" href="../src/output.css">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @font-face {
+            font-family: vazir;
+            src: url("../font-vazir/Vazir-Medium-FD.woff") format("woff");
+            src: url("../font-vazir/Vazir-Medium-FD.woff2") format("woff2");
+        }
+
+        *{
+            margin: 0;
+            padding:0;
+            box-sizing: border-box;
+
+            font-family:vazir;
+        }
+
+        @media (max-width: 1280px) {
+            *{
+                font-size:14px;
+            }
+        }
+        @media (max-width: 1130px) {
+            *{
+                font-size:13px;
+            }
+        }
+        @media (max-width: 1045px) {
+            *{
+                font-size:12px;
+            }
+        }
+        @media (max-width: 890px) {
+            *{
+                font-size:11px;
+            }
+        }
+        @media (max-width: 670px) {
+            *{
+                font-size:10px;
+            }
+        }
+        
+
+        #main .main-container .inset{
+            box-shadow:
+            inset 0 1px 3px rgba(255,255,255,0.7),
+            inset 0 -2px 3px rgba(0,0,0,0.15),
+            0 6px 12px rgba(0,0,0,0.2)
+        }
+        
+        .insetgreen{box-shadow: 
+            inset 0 2px 4px rgba(255,255,255,0.3),
+            inset 0 -3px 6px rgba(0,0,0,0.3),
+            0 8px 15px rgba(0,0,0,0.25);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-r from-black/20 via-white to-black/20">
+    <!-- _palet____white   --green--#2ecc71      --orange--#e67e22____ -->
+    <!-- ____________________header___________ -->
+    <header id="header" class=" text-black/80">
+        <div class="insetgreen header-container lg:w-[77rem] md:w-[67rem]  sm:w-[57rem] mt-2 rounded-full flex justify-between content-center h-auto p-2 mx-auto bg-[#2ecc71]">
+            <!-- logo -->
+            <div class="">
+                <h1 class="flex h-auto items-center w-auto">
+                    <a href="#"><img class="h-[3rem]" src="../img/logo3.png" alt="زمین باز"></a>
+                    <p class="w-auto text-2xl mr-2">زمین باز</p>
+                </h1>
+            </div>
+
+            <!-- menu -->
+            <div class=""></div>
+
+            <!-- sign-in -->
+            <div class="">
+                <div class="flex items-center h-full">
+                    <button onclick="window.location.href='./Registeration.html'" style="transition: 0.4s;" class="block border-b-4 border-white hover:border-[#e67e22] ml-2 py-2 px-3 hover:bg-white rounded-full active:scale-95 transition duration-300">ثبت مکان شما <span class="fas fa-futbol"></span></button>
+                    <button onclick="window.location.href='./login-signup.html'" style="transition: 0.4s;" class="block border-b-4 border-white hover:border-[#e67e22] py-2 px-4  hover:bg-[#fff] rounded-full active:scale-95 transition duration-300">ثبت نام / ورود <span class="fas fa-sign-out-alt"></span></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ______________________main_____________ -->
+    <main id="main" class=" text-black/80 h-auto">
+        <div class="main-container lg:w-[77rem] md:w-[67rem] sm:w-[57rem] h-auto mx-auto p-2 mt-5 ">
+            <!-- section-1 -->
+            <section class="section1 h-auto rounded-xl inset">
+                <div class="p-5 text-center flex justify-center relative">
+                    <h2 class="text-center text-2xl">حریم خصوصی کاربر</h2>
+                    <a style="transition:0.3s;" href="../index.html" class="absolute bottom-1 left-5 flex justify-self-end items-center flex-col-reverse px-8 active:scale-95 transition duration-300">خانه<span class="fas fa-home text-3xl"></span></a>
+                </div>
+            </section>
+
+            <!-- section-2 -->
+            <section class="insetgreen section2 rounded-xl bg-[#2ecc71] mt-8">
+                <div class="p-5 py-5">
+
+                    <ul class="mb-10 p-5 rounded-xl inset">
+                        <dt class="text-xl text-white mb-2">🔒 حریم خصوصی کاربران وب‌سایت زمین باز</dt>
+                        <dd class="mr-2 list-disc">وب‌سایت زمین باز متعهد است از اطلاعات شخصی کاربران خود با نهایت دقت و بر اساس قوانین جمهوری اسلامی ایران حفاظت نماید. استفاده از خدمات سایت به منزله‌ی پذیرش سیاست‌های حفظ حریم خصوصی زیر است.</dd>
+                    </ul>
+                    <ul class="mb-10 p-5 rounded-xl inset">
+                        <dt class="text-xl text-white mb-2">جمع‌آوری اطلاعات</dt>
+                        <li class="mr-2 list-disc">هنگام ثبت‌نام یا رزرو سانس، اطلاعاتی مانند نام، شماره تماس، ایمیل و سایر داده‌های لازم از کاربران دریافت می‌شود.</li>
+                        <li class="mr-2 list-disc">این اطلاعات صرفاً برای مدیریت رزرو، پشتیبانی مشتریان و بهبود کیفیت خدمات استفاده می‌شود.</li>
+                    </ul>
+                    <ul class="mb-10 p-5 rounded-xl inset">
+                        <dt class="text-xl text-white mb-2">استفاده از اطلاعات</dt>
+                        <dt class="mr-2 list-disc">اطلاعات کاربران فقط برای اهداف زیر استفاده می‌شود:</dt>
+                        <li class="mr-2 list-decimal">ثبت و تأیید رزرو سانس‌ها</li>
+                        <li class="mr-2 list-decimal">ارتباط پشتیبانی با کاربر در مواقع ضروری</li>
+                        <li class="mr-2 list-decimal">ارسال اطلاعیه‌ها، فاکتورها و تغییرات مربوط به خدمات</li>
+                        <li class="mr-2 list-decimal">تحلیل رفتار کاربران برای بهبود عملکرد سایت</li>
+                        <li class="mr-2 list-disc">زمین باز اطلاعات کاربران را به هیچ شخص، شرکت یا سازمانی منتقل یا فروخته نمی‌کند مگر در مواردی که قانون الزام کرده باشد.</li>
+                    </ul>
+                    <ul class="mb-10 p-5 rounded-xl inset">
+                        <dt class="text-xl text-white mb-2">امنیت اطلاعات</dt>
+                        <li class="mr-2 list-disc">تمامی اطلاعات کاربران در سرورهای امن نگهداری می‌شود و دسترسی به آن‌ها محدود به مدیران مجاز سیستم است.</li>
+                        <li class="mr-2 list-disc">زمین باز از پروتکل‌های استاندارد امنیتی برای حفاظت از داده‌های کاربران در برابر دسترسی‌های غیرمجاز، سرقت یا افشا استفاده می‌کند.</li>
+                        <li class="mr-2 list-disc">کاربران نیز موظف‌اند اطلاعات حساب کاربری و رمز عبور خود را به‌صورت محرمانه نگهداری نمایند.</li>
+                    </ul>
+                    <ul class="mb-10 p-5 rounded-xl inset">
+                        <dt class="text-xl text-white mb-2">مسئولیت کاربران</dt>
+                        <li class="mr-2 list-disc">کاربران متعهد هستند اطلاعات صحیح و واقعی در سامانه وارد کنند. در صورت ثبت اطلاعات نادرست، مسئولیت آن بر عهده کاربر است.</li>
+                        <li class="mr-2 list-disc">در صورت مشاهده‌ی تخلف یا استفاده غیرمجاز از حساب کاربری، کاربر موظف است در اسرع وقت موضوع را به پشتیبانی اطلاع دهد.</li>
+                    </ul>
+                    <ul class="mb-10 p-5 rounded-xl inset">
+                        <dt class="text-xl text-white mb-2">اشتراک‌گذاری اطلاعات با نهادهای قانونی</dt>
+                        <li class="mr-2 list-disc">در صورت درخواست رسمی از سوی مراجع ذی‌صلاح قضایی یا امنیتی، زمین باز موظف است اطلاعات مورد نیاز را مطابق با قوانین کشور در اختیار آن نهادها قرار دهد.</li>
+                    </ul>
+                    <ul class="mb-10 p-5 rounded-xl inset">
+                        <dt class="text-xl text-white mb-2">تغییر در سیاست حریم خصوصی</dt>
+                        <li class="mr-2 list-disc">زمین باز حق دارد در هر زمان مفاد این سیاست را با توجه به تغییرات قانونی یا بهبود خدمات اصلاح نماید.</li>
+                        <li class="mr-2 list-disc">نسخه‌ی به‌روزشده از طریق سایت منتشر و از زمان انتشار لازم‌الاجرا خواهد بود.</li>
+                    </ul>
+                    <ul class=" p-5 rounded-xl inset">
+                        <dt class="text-xl text-white mb-2">تماس با ما</dt>
+                        <li class="mr-2 list-disc">در صورت داشتن هرگونه سؤال یا نگرانی در خصوص حفظ حریم خصوصی، کاربران می‌توانند از طریق بخش ارتباط با ما با پشتیبانی زمین باز تماس حاصل نمایند.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- section-3 -->
+            <section class="section4 my-8 p-5 inset rounded-xl">
+                <div class="text-center">
+                    <div class="flex justify-center gap-3 text-lg">
+                        <p>پشتیبانی و ساعت پاسخگویی :</p>
+                        <p> 11صبح الی 12شب</p>
+                    </div>
+                    <!-- <button style="transition: 0.4s;" class="text-lg mx-auto hover:text-[#e67e22]  mt-2 px-4 py-1 bg-[#2ecc71] hover:bg-[#fff] rounded-full transition duration-300 active:scale-95">بتماس</button> -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- ______________________footer_____________ -->
+    <footer id="footer" class="text-black/80 ">
+        <div class="insetgreen footer-container lg:w-[77rem] md:w-[67rem] sm:w-[57rem] h-auto mx-auto p-2 mb-2 rounded-xl bg-[#2ecc71]">
+            <div class="flex justify-around flex-col sm:flex sm:flex-row">
+                <div class="py-10 text-center sm:text-start">
+                    <h5 class="text-3xl">اطلاعات ما</h5>
+                    <ul class=" mt-5 flex flex-col gap-5">
+                        <li>
+                            <button onclick="window.location.href='./About-us.html'" style="transition:0.4s;" class="hover:bg-white border-r-4 border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">درباره ما</button>
+                        </li>
+                        <li>
+                            <button onclick="window.location.href='./Contact-us.html'" style="transition:0.4s;" class="hover:bg-white border-r-4 border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">ارتباط با ما</button>
+                        </li>
+                        <li>
+                            <button onclick="window.location.href='./Rules.html'" style="transition:0.4s;" class="hover:bg-white border-r-4 border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">شرایط و قوانین</button>
+                        </li>
+                    </ul>
+                </div>
+                <div class="py-5 sm:py-10 text-center sm:text-start">
+                    <h5 class="text-3xl">کاربر</h5>
+                    <ul class=" mt-5 flex flex-col gap-5">
+                        <li>
+                            <button onclick="window.location.href='./Questions.html'" style="transition:0.4s;" class="hover:bg-white border-r-4 border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">سوالات متداول</button>
+                        </li>
+                        <!-- <li>
+                            <button style="transition:0.4s;" class="hover:bg-white border-r-4 border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">ارتباط با ما</button>
+                        </li> -->
+                        <li>
+                            <button onclick="window.location.href='./Criticism.html'" style="transition:0.4s;" class="hover:bg-white border-r-4  border-l-4 sm:border-l-0 hover:border-[#e67e22] rounded-xl px-4 transition duration-300 active:scale-95">انتقادها و پیشنهادها</button>
+                        </li>
+                    </ul>
+                </div>
+                <div class="py-10 text-center sm:text-start">
+                    <h5 class="text-3xl">شهر های تحت پوشش</h5>
+                    <ul class=" mt-5 flex flex-col gap-5">
+                        <li>
+                            <p class="inline border-r-4 border-l-4 sm:border-l-0 pr-4   px-4 transition duration-300">ساری</p>
+                        </li>
+                        <li>
+                            <p class="inline border-r-4 border-l-4 sm:border-l-0 pr-4   px-4 transition duration-300 opacity-50" >قائمشهر...به‌زودی</p>
+                        </li>
+                        <li>
+                            <p class="inline border-r-4 border-l-4 sm:border-l-0 pr-4   px-4 transition duration-300 opacity-50" >نکا...به‌زودی</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright text-center">تمامی حقوق این سایت برای <a href="../index.html" class="text-black hover:text-white border-b-2 border-black hover:border-white transition duration-300">زمین باز</a> محفوظ است &copy;</div>
+        </div>
+    </footer>
+
+</body>
+</html>
